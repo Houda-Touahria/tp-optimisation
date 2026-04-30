@@ -1,9 +1,5 @@
 # TP Optimisation Combinatoire – TSP & Knapsack
 
-**Auteur** : Houda Touahria  
-**Master 1** – AI & Data Science  
-**Université d'El Oued**
-
 ## Objectif
 
 Implémentation et comparaison de trois algorithmes d’optimisation :
