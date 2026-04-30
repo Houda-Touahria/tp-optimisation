@@ -20,9 +20,7 @@ def greedy_knapsack(weights, values, capacity):
 def local_search_knapsack(weights, values, capacity, max_iter=1000):
     n = len(weights)
     
-    solution = [random.randint(0, 1) for _ in range(n)]
-    while total_weight(solution, weights) > capacity:
-        solution = [random.randint(0, 1) for _ in range(n)]
+    solution = greedy_knapsack(weights, values, capacity)
     
     best_solution = solution[:]
     best_value = total_value(best_solution, values)

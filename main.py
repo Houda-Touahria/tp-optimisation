@@ -11,8 +11,7 @@ print("=" * 70)
 print("PROBLEME DU SAC A DOS (KNAPSACK)")
 print("=" * 70)
 
-knapsack_sizes = [50, 100, 200, 500]
-
+knapsack_sizes = [50, 100] 
 for n in knapsack_sizes:
     print(f"\n n = {n}")
     print("-" * 50)
@@ -42,7 +41,7 @@ print("\n" + "=" * 70)
 print("PROBLEME DU VOYAGEUR DE COMMERCE (TSP)")
 print("=" * 70)
 
-filepath = "data/bier127.tsp"
+filepath = "data/sample5.tsp"
 
 try:
     cities = read_tsplib(filepath)

@@ -17,7 +17,7 @@ def greedy_tsp(cities):
     
     return tour
 
-def local_search_tsp(cities, max_iter=1000):
+def local_search_tsp(cities, max_iter=50): 
     n = len(cities)
     tour = greedy_tsp(cities)
     improved = True
@@ -38,7 +38,7 @@ def local_search_tsp(cities, max_iter=1000):
     
     return tour
 
-def simulated_annealing_tsp(cities, T_init=100, T_min=1, alpha=0.95, max_iter=100):
+def simulated_annealing_tsp(cities, T_init=100, T_min=1, alpha=0.95, max_iter=10):
     n = len(cities)
     tour = greedy_tsp(cities)
     best_tour = tour[:]
